@@ -65,7 +65,7 @@ export default function Footer() {
             </h4>
             <div className="flex flex-wrap gap-1.5">
               <a
-                href="https://avnergomes.github.io/vbp-parana/"
+                href="https://datageoparana.github.io/vbp-parana/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center px-2.5 py-1 text-[10px] rounded-full border border-dark-700 text-dark-300 hover:text-primary-400 hover:border-primary-500 transition-colors"
@@ -73,7 +73,7 @@ export default function Footer() {
                 VBP Paraná
               </a>
               <a
-                href="https://avnergomes.github.io/precos-diarios/"
+                href="https://datageoparana.github.io/precos-diarios/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center px-2.5 py-1 text-[10px] rounded-full border border-dark-700 text-dark-300 hover:text-primary-400 hover:border-primary-500 transition-colors"
@@ -81,7 +81,7 @@ export default function Footer() {
                 Preços Diários
               </a>
               <a
-                href="https://avnergomes.github.io/precos-florestais/"
+                href="https://datageoparana.github.io/precos-florestais/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center px-2.5 py-1 text-[10px] rounded-full border border-dark-700 text-dark-300 hover:text-primary-400 hover:border-primary-500 transition-colors"
@@ -89,7 +89,7 @@ export default function Footer() {
                 Preços Florestais
               </a>
               <a
-                href="https://avnergomes.github.io/precos-de-terras/"
+                href="https://datageoparana.github.io/precos-de-terras/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center px-2.5 py-1 text-[10px] rounded-full border border-dark-700 text-dark-300 hover:text-primary-400 hover:border-primary-500 transition-colors"
@@ -97,7 +97,7 @@ export default function Footer() {
                 Preços de Terras
               </a>
               <a
-                href="https://avnergomes.github.io/emprego-agro-parana/"
+                href="https://datageoparana.github.io/emprego-agro-parana/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center px-2.5 py-1 text-[10px] rounded-full border border-dark-700 text-dark-300 hover:text-primary-400 hover:border-primary-500 transition-colors"
@@ -105,7 +105,7 @@ export default function Footer() {
                 Emprego Agro
               </a>
               <a
-                href="https://avnergomes.github.io/censo-parana/"
+                href="https://datageoparana.github.io/censo-parana/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center px-2.5 py-1 text-[10px] rounded-full border border-dark-700 text-dark-300 hover:text-primary-400 hover:border-primary-500 transition-colors"
@@ -113,7 +113,7 @@ export default function Footer() {
                 Censo Paraná
               </a>
               <a
-                href="https://avnergomes.github.io/credito-rural-parana/"
+                href="https://datageoparana.github.io/credito-rural-parana/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center px-2.5 py-1 text-[10px] rounded-full border border-dark-700 text-dark-300 hover:text-primary-400 hover:border-primary-500 transition-colors"
@@ -121,7 +121,7 @@ export default function Footer() {
                 Crédito Rural
               </a>
               <a
-                href="https://avnergomes.github.io/saude-parana/"
+                href="https://datageoparana.github.io/saude-parana/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center px-2.5 py-1 text-[10px] rounded-full border border-dark-700 text-dark-300 hover:text-primary-400 hover:border-primary-500 transition-colors"
@@ -129,7 +129,7 @@ export default function Footer() {
                 Saúde Paraná
               </a>
               <a
-                href="https://avnergomes.github.io/seguranca-parana/"
+                href="https://datageoparana.github.io/seguranca-parana/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center px-2.5 py-1 text-[10px] rounded-full border border-dark-700 text-dark-300 hover:text-primary-400 hover:border-primary-500 transition-colors"

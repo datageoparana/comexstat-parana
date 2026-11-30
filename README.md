@@ -2,7 +2,7 @@
 
 Dashboard de comércio exterior agrícola do Paraná (2020–2025), com dados do ComexStat/MDIC. Visualiza fluxos comerciais com 221 países, cadeias produtivas via diagrama Sankey, municípios exportadores e previsões de curto prazo.
 
-**🔗 [Acessar dashboard](https://avnergomes.github.io/comexstat-parana/)**
+**🔗 [Acessar dashboard](https://datageoparana.github.io/comexstat-parana/)**
 
 Parte do ecossistema **[Datageo Paraná](https://datageoparana.github.io)**.
 
@@ -71,7 +71,7 @@ comexstat-parana/
 
 ```bash
 # Clone
-git clone https://github.com/avnergomes/comexstat-parana.git
+git clone https://github.com/datageoparana/comexstat-parana.git
 cd comexstat-parana/dashboard
 
 # Instalar dependências
@@ -90,4 +90,4 @@ O pipeline na raiz do repositório segue as etapas: `download_data.py` coleta os
 
 ## Licença
 
-Dados públicos. Dashboard desenvolvido por [Avner Gomes](https://avnergomes.github.io/portfolio/).
+Dados públicos. Dashboard em adoção pelo [IDR-Paraná](https://www.idrparana.pr.gov.br/).

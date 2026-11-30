@@ -22,5 +22,5 @@
 - ComexStat/MDIC (Ministério do Desenvolvimento, Indústria, Comércio e Serviços) Paraná dashboard — ComexStat Paraná
 
 ## Optional
-- [Sitemap](https://avnergomes.github.io/comexstat-parana/sitemap.xml)
+- [Sitemap](https://datageoparana.github.io/comexstat-parana/sitemap.xml)
 - [Parent hub: DataGeo Paraná](https://datageoparana.github.io/)

@@ -41,7 +41,7 @@ CAPITULOS_AGRO = list(range(1, 25))
 # ponytail: REMOVER quando o certificado for renovado.
 INSECURE_SSL_HOSTS = {"balanca.economia.gov.br"}
 REQUEST_HEADERS = {
-    "User-Agent": "Mozilla/5.0 (compatible; GitHubActions/1.0; +https://github.com/avnergomes/comexstat-parana)"
+    "User-Agent": "Mozilla/5.0 (compatible; GitHubActions/1.0; +https://github.com/datageoparana/comexstat-parana)"
 }
 
 
